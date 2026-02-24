@@ -1,0 +1,45 @@
+.page{
+    background-color: black;
+    place-self: center;
+    width: 80%;
+    padding: 50px;
+}
+
+.section{
+    background-color:rgb(32, 31, 31);
+    place-self: center;
+    width: 20%;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+img{
+    border-radius: 100px;
+    width: 40%;
+
+}
+h3{
+    color: white;
+}
+h4{
+    color: yellowgreen;
+    font-size: 11px;
+}
+
+p{
+    color: white;
+    font-size: 14px;
+}
+button{
+    color: white;
+    width: 90%;
+    padding : 10px ;
+    margin : 5px;
+    background-color: Grey;
+    border-radius: 10px;
+}
+button:hover{
+    background-color: yellowgreen;
+    color: black;
+}
